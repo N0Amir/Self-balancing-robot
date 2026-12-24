@@ -2,7 +2,7 @@ CC        := gcc
 CXX       := g++
 
 SRC_DIR   := ../firmware/self_balancing_robot/src
-BUILD_DIR := build
+BUILD_DIR := ../build/tests
 TARGET    := $(BUILD_DIR)/run_tests
 
 CFLAGS    := -std=c11 -Wall -Wextra -Wpedantic -g -O0 -I$(SRC_DIR)
