@@ -2,7 +2,11 @@
 
 Двоколісний самобалансуючий робот на **Arduino Nano (ATmega328P)** з фільтром Калмана, PID-регулятором та юніт-тестами на GoogleTest. Прошивка написана на чистому C без динамічної пам’яті (`malloc`).
 
-![Demo](media/demo.gif) 
+https://github.com/user-attachments/assets/0cd34f5f-584f-47a7-a58b-b0af80f9dbc6
+
+
+
+
 
 ## Апаратна частина
 * **Мікроконтролер:** Arduino Nano (ATmega328P)
